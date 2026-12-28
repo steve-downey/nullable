@@ -16,8 +16,7 @@ install(
 install(
     TARGETS beman_nullable
     EXPORT beman_nullable_export
-    DESTINATION
-    ${CMAKE_INSTALL_LIBDIR}
+    DESTINATION ${CMAKE_INSTALL_LIBDIR}
     FILE_SET beman_nullable_headers
         DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
         COMPONENT beman_nullable_development

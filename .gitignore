@@ -1,13 +1,41 @@
-/.update-submodules
+# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
+/.cache
+/compile_commands.json
+/build
+
+# ignore emacs temp files
+*~
+\#*\#
+
+# ignore vscode settings
+.vscode
+
+# ignore vim swap files
+.swp
+
+# ignore merge/patch backup files
+.orig
+
+# build artifacts from Makefile workflow
 /.build/
-/.cache/
 /.install/
+/.update-submodules
+
+# uv lock file (generated, not committed)
+/uv.lock
+
+# Python virtual environment
+.venv/
+
+# Claude Code local settings
+/.claude/
+
+# project rules
+/.cache/
 /.venv/
 /.vscode/
-
 /cmake.bld
-/compile_commands.json
-
 /papers/**/*.aux
 /papers/**/*.bbl
 /papers/**/*.blg
