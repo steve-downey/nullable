@@ -38,8 +38,8 @@ if(NULLABLE_ENABLE_TESTING)
             beman_nullable_test
             PRIVATE
                 FILE_SET beman_nullable_test_headers
-                TYPE HEADERS
-                BASE_DIRS tests
+                    TYPE HEADERS
+                    BASE_DIRS tests
         )
         # Tests
         add_subdirectory(tests/beman/nullable)
