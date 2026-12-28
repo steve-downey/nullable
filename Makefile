@@ -119,7 +119,7 @@ compile-headers: $(_build_path)/CMakeCache.txt ## Compile the headers
 
 .PHONY: install
 install: $(_build_path)/CMakeCache.txt compile ## Install the project
-	$(CMAKE) --install $(_build_path) --config $(CONFIG) --component beman.nullable --verbose
+	$(CMAKE) --install $(_build_path) --config $(CONFIG) --component beman_nullable_development --verbose
 
 .PHONY: clean-install
 clean-install:

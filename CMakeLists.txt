@@ -54,6 +54,8 @@ Consider using CMAKE_PROJECT_TOP_LEVEL_INCLUDES=./cmake/use-fetch-content.cmake 
     endif()
 endif()
 
+include(GNUInstallDirs)
+
 add_subdirectory(include/beman/nullable)
 
 add_subdirectory(examples)
