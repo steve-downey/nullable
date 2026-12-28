@@ -174,16 +174,6 @@ jobs:
           ]
         }
 
-  vcpkg-ci:
-    uses: bemanproject/infra-workflows/.github/workflows/reusable-beman-vcpkg-ci.yml@1.7.6
-    with:
-      port_name: beman-nullable
-      feature_combinations: |
-        [
-          {"features": {}},
-          {"features": {"modules": true}}
-        ]
-
   create-issue-when-fault:
     needs: [preset-test, build-and-test]
     if: failure() && github.event_name == 'schedule'

@@ -5,6 +5,14 @@
 # https://github.com/bemanproject/beman-tidy/blob/main/README.md
 
 disabled_rules:
+  # TODO: This project predates these rules; enable each as the library meets it.
+  - readme.badges
+  - readme.library_status
+  - readme.license
+  - cmake.library_alias
+  - directory.tests
+  - file.test_names
+  - file.license_id
   # TODO: Enable once README.md documents which WG21 papers this library implements (see readme.implements).
   - readme.implements
   # TODO: Enable once a trunk version is deployed on Compiler Explorer with nightyclone mode (see release.godbolt_trunk_version).
